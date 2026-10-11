@@ -2,7 +2,7 @@
 
 Which ordinary passports can enter **mainland China without a visa**, under which policy, and until when. One row per passport (194), checked daily against official Chinese sources.
 
-**Rules last changed 2026-09-29.** This copy was checked against the official sources on 2026-10-10; the live answers for every passport, in 10 languages, and the latest check date are at **[chinavisacheck.com](https://chinavisacheck.com/china-visa/)**
+**Rules last changed 2026-09-29.** This copy was checked against the official sources on 2026-10-11; the live answers for every passport, in 10 languages, and the latest check date are at **[chinavisacheck.com](https://chinavisacheck.com/china-visa/)**
 
 | Policy | Countries | Stay | Notes |
 |---|---|---|---|
@@ -19,6 +19,7 @@ Visa-free entry covers tourism, business, visiting family and friends, exchange 
 - [`data/china-visa-by-passport.csv`](data/china-visa-by-passport.csv): one row per passport: `country, iso2, visa_free_30_days, basis, valid_until, transit_240_hour, hainan_30_day, airside_transit_24_hour, page`
 - [`data/china-visa-rules.json`](data/china-visa-rules.json): the same rules grouped by policy, with sources (also served at https://chinavisacheck.com/data/china-visa-rules.json)
 - Plain-text summary of every passport: https://chinavisacheck.com/llms-full.txt
+- The same two files on Kaggle: https://www.kaggle.com/datasets/oliverchenchen/china-visa-rules-by-passport
 
 ## Official sources
 
