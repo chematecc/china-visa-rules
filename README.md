@@ -2,7 +2,7 @@
 
 Which ordinary passports can enter **mainland China without a visa**, under which policy, and until when. One row per passport (194), checked daily against official Chinese sources.
 
-**Rules last changed 2026-09-29.** This copy was checked against the official sources on 2026-10-11; the live answers for every passport, in 10 languages, and the latest check date are at **[chinavisacheck.com](https://chinavisacheck.com/china-visa/)**
+**Rules last changed 2026-09-29.** This copy was checked against the official sources on 2026-10-20; the live answers for every passport, in 10 languages, and the latest check date are at **[chinavisacheck.com](https://chinavisacheck.com/china-visa/)**
 
 | Policy | Countries | Stay | Notes |
 |---|---|---|---|
@@ -20,6 +20,24 @@ Visa-free entry covers tourism, business, visiting family and friends, exchange 
 - [`data/china-visa-rules.json`](data/china-visa-rules.json): the same rules grouped by policy, with sources (also served at https://chinavisacheck.com/data/china-visa-rules.json)
 - Plain-text summary of every passport: https://chinavisacheck.com/llms-full.txt
 - The same two files on Kaggle: https://www.kaggle.com/datasets/oliverchenchen/china-visa-rules-by-passport
+
+## Use it as an API
+
+The JSON file is also a free, read-only API:
+
+```
+GET https://chinavisacheck.com/data/china-visa-rules.json
+```
+
+- **Auth:** none. No key, no sign-up. HTTPS only.
+- **CORS:** `Access-Control-Allow-Origin: *`, so it can be called from a browser on any site.
+- **Freshness:** updated the day the rules change (`last_changed`); `last_verified` is the last day it was checked against the official sources (daily).
+- **Fields:** `policies.unilateral_30_day.countries[]` (`country`, `iso2`, `valid_until`), `policies.mutual_exemption.countries[]`, `policies.transit_240_hour.countries[]` (with `stay_hours`, `ports`, `provinces`, `requirement`), `policies.hainan_30_day.countries[]`, `policies.airside_24_hour`, `decision_2027` (the renewal of the 30-day list after 2026-12-31) and `sources`. Countries are English names with ISO 3166-1 alpha-2 codes.
+
+```sh
+# Is a Japanese passport on the 30-day visa-free list, and until when?
+curl -s https://chinavisacheck.com/data/china-visa-rules.json | jq '.policies.unilateral_30_day.countries[] | select(.iso2 == "JP")'
+```
 
 ## Official sources
 
