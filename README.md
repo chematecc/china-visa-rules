@@ -2,11 +2,11 @@
 
 Which ordinary passports can enter **mainland China without a visa**, under which policy, and until when. One row per passport (194), checked daily against official Chinese sources.
 
-**Rules last changed 2026-09-29.** This copy was checked against the official sources on 2026-11-01; the live answers for every passport, in 10 languages, and the latest check date are at **[chinavisacheck.com](https://chinavisacheck.com/china-visa/)**
+**Rules last changed 2026-12-01.** This copy was checked against the official sources on 2026-12-01; the live answers for every passport, in 10 languages, and the latest check date are at **[chinavisacheck.com](https://chinavisacheck.com/china-visa/)**
 
 | Policy | Countries | Stay | Notes |
 |---|---|---|---|
-| 30-day unilateral visa-free entry | 50 | 30 days | Most valid until 2026-12-31; Russia until 2027-12-31; Brunei no end date |
+| 30-day unilateral visa-free entry | 50 | 30 days | 49 countries valid until 2028-12-31; Brunei no end date |
 | Mutual visa exemption | 29 | usually 30 days per entry | Bilateral agreements |
 | 240-hour visa-free transit | 57 | 10 days | Onward ticket to a third country; 65 ports in 24 provinces |
 | Hainan 30-day visa-free | 61 | 30 days | Hainan Province only |
@@ -50,7 +50,7 @@ The whole rule set is also one static file, https://chinavisacheck.com/data/chin
 - https://cs.mfa.gov.cn/lh/lhqz_149493/list/
 - https://en.nia.gov.cn/n147418/n147463/c183390/content.html
 
-Rules change; the 30-day list is due to expire on 2026-12-31 unless China extends it. Check the date above, or the live answer at [chinavisacheck.com](https://chinavisacheck.com/china-visa/), before relying on a row. Not legal advice; not a government source.
+Rules change; the 30-day list is due to expire on 2028-12-31 unless China extends it. Check the date above, or the live answer at [chinavisacheck.com](https://chinavisacheck.com/china-visa/), before relying on a row. Not legal advice; not a government source.
 
 ## Show the answer on your own site
 
