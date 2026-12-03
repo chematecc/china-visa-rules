@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+dist/
+out/
+.wrangler/
+.vercel/
+.DS_Store
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
